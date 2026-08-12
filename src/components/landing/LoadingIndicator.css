@@ -1,0 +1,23 @@
+.loading-bar-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.15);
+  z-index: 50;
+}
+
+.loading-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-purple-500), var(--color-sky-400));
+  transition: width 0.15s linear;
+  box-shadow: 0 0 12px rgba(95, 208, 250, 0.7);
+}
+
+.loading-caption {
+  font-size: 0.85rem;
+  color: var(--color-sky-100);
+  opacity: 0.85;
+  margin-top: 6px;
+}

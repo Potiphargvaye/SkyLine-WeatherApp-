@@ -1,0 +1,73 @@
+.landing-hero-content {
+  max-width: 520px;
+}
+
+.landing-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  backdrop-filter: blur(6px);
+}
+
+.landing-title {
+  font-size: 3.4rem;
+  line-height: 1.05;
+  color: var(--color-white);
+  letter-spacing: -0.02em;
+}
+
+.landing-title-accent {
+  color: var(--color-sky-300);
+}
+
+.landing-subtitle {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+  margin-top: 4px;
+  font-family: var(--font-display);
+}
+
+.landing-description {
+  margin-top: 20px;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 440px;
+}
+
+.feature-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.feature-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-white);
+  backdrop-filter: blur(6px);
+}
+
+.landing-footnote {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 26px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.7);
+}
